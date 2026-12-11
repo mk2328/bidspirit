@@ -1,0 +1,140 @@
+/* =========================================
+   NEW STYLES (global.css is unchanged)
+   ========================================= */
+
+/* About Us: contact line */
+.about-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-size: 0.8rem;
+  color: var(--text-dark);
+}
+.about-contact i { color: var(--gold-text); margin-right: 4px; }
+
+/* Card: base price + bid box */
+.base-price {
+  display: block;
+  font-size: 0.64rem;
+  color: var(--secondary-accent);
+}
+.bid-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 6px;
+  background: #ffffff;
+  border: 1px solid var(--gold-line);
+  border-radius: 50px;
+}
+.bid-step {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--primary-buttons-banners);
+  font-size: 1.1rem;
+  line-height: 1;
+  padding: 0;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.bid-step:hover, .bid-step:focus-visible {
+  background-color: var(--primary-buttons-banners);
+  color: var(--gold);
+}
+.bid-amount {
+  flex: 1;
+  text-align: center;
+  font-family: var(--heading-font);
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--primary-buttons-banners);
+  white-space: nowrap;
+}
+.btn-bid {
+  background-color: var(--gold);
+  color: var(--primary-buttons-banners);
+  border: 0;
+  border-radius: 50px;
+  padding: 5px 12px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.btn-bid:hover, .btn-bid:focus-visible {
+  background-color: var(--primary-buttons-banners);
+  color: #ffffff;
+}
+
+/* Gallery: show the whole picture (no cropping) */
+.gal-item img { object-fit: contain; }
+
+/* Footer sitemap (Home -> pages) */
+.sitemap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.sm-home {
+  min-width: 220px;
+  padding: 10px 24px;
+  text-align: center;
+  font-weight: 700;
+  color: var(--gold);
+  background-color: #3E0F18;
+  border: 1px solid var(--gold);
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.25);
+  text-decoration: none;
+}
+.sm-line {
+  width: 2px;
+  height: 26px;
+  background-color: var(--gold);
+}
+.sm-children {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 18px;
+}
+.sm-children li {
+  text-align: center;
+  width: 150px;
+}
+.sm-children li::before {
+  content: "\25BC";
+  display: block;
+  color: var(--gold);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+.sm-children a {
+  display: block;
+  padding: 10px 6px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--primary-buttons-banners);
+  background-color: #ffffff;
+  border: 2px solid var(--gold);
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.sm-home:hover, .sm-home:focus-visible { color: #ffffff; }
+.sm-children a:hover, .sm-children a:focus-visible {
+  background-color: var(--gold);
+  color: var(--primary-buttons-banners);
+  padding-left: 6px; /* cancels the footer link slide effect */
+}
+
+@media (max-width: 575.98px) {
+  .sm-children li { width: 44%; }
+}
